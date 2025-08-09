@@ -1,0 +1,965 @@
+
+    /* MOBILE ONLY */
+    @media only screen and (min-width: 500px) and (max-width: 700px) {
+        
+        body {
+            background-color: rgba(22, 35, 28, 0.934);
+        }
+
+        /* Mobile layout */
+        .container {
+            display: grid;
+            grid-template-columns: 100vw;
+            grid-template-rows: 7vh 10vh 60vh 15vh 90vh 7vh;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        div.header {  
+            width: 95%;     
+        }
+
+        div.nav {
+            width: 96.7%;
+        }
+
+        .tweet {
+            display: none; 
+        }
+
+        div.buttons-container {
+            display: none;
+        }
+  
+    }
+
+    /* TABLET ONLY */
+    @media only screen and (min-width: 701px) and (max-width: 1280px) {
+        
+        body {
+            background-color: rgba(22, 35, 28, 0.934);
+            overflow-x: hidden;
+        }
+
+        /* Tablet layout */
+        .container {
+            display: grid;
+            grid-template-columns: 20vw 80vw;
+            grid-template-rows: 18vh 60vh 15vh 80vh 7vh;   
+        }
+
+        div.nav {
+            display: grid;
+            grid-column: 2 / 2;
+            height: 40%;
+            align-self: center;
+            width: 97.6%;
+        }
+
+            a.navHome, a.navFav, a.navInfo, a.navSearch {
+                font-size: 30px;
+                align-items: center;
+            }
+
+            svg.svgIcon {
+                width: 50px;
+                height: 50px;
+                align-self: center;
+            }
+
+        div.GlonkLogo {
+            display: grid;
+            grid-column: 1 / 1;
+            
+        }
+
+        div.header {
+            display: grid;
+            grid-column: 1 / span 2;
+            grid-row: 2 / span 1;
+            width: 97%;
+        }
+
+            div.divHeaderh1, div.divHeaderh2 {
+                width: fit-content;
+                padding: 5px;
+                height: 40%;
+                font-size: 20px;
+        }
+
+        div.emailBorder {
+            display: grid;
+            grid-column: 1 / span 2;
+            grid-row: 3 / span 1;
+            display: inline-block;
+            width: 97%;
+        }
+            svg.mailIcon {
+                width: 40px;
+                height: 40px;
+                margin-top: 15px;
+                margin-left: 20px;
+            }
+
+            p.email {
+                margin-top: 22px;
+                margin-bottom: 0px;
+                padding: 0px;
+                width: auto;
+                height: 20%;
+            }
+            
+            div.emailInput {
+                align-self: center;
+                width: auto;
+                height: 0px;
+            }
+
+            input.emailBox {
+                width: 350px;
+                height: 30px;
+                font-size: 18px;
+            }
+
+            button.subButton {
+                width: 100px;
+                height: 35px;
+                font-size: 18px;
+        }
+
+        .tweet {
+            display: none;
+        }
+
+        div.middle {
+            grid-column: 1 / span 2;
+            grid-row: 4 / span 1;
+            margin-right: 1px;
+            width: 97%;
+            scrollbar-width: none;
+        }
+        
+            div.galleryItem {
+                display: inline-block;
+                width: 30%;
+                height: 80%;
+                align-items: center;
+                margin-left: 40px;
+            }
+
+            .galleryItem p {
+                height: 60px;
+                padding-bottom: 10px;
+                text-align: left;
+            }
+
+            .galleryItem h6 {
+                height: 20px;
+                padding: 10px;
+                text-align: left;
+        }
+
+        div.footer {
+            display: grid;
+            grid-column: 1 / span 2;
+            grid-row: 5 / span 1;
+            align-content: center;
+            width: 97%;
+        }
+
+            div.footer img {
+                width: 40px;
+                height: 40px;
+                margin-top: 20px;
+            }
+
+    }
+
+    /* DESKTOP ONLY */
+    @media only screen and (min-width: 1281px) and (max-width: 1600px) {
+
+        body {
+            background-color: rgba(22, 35, 28, 0.934);
+            overflow-x: hidden;
+        }
+
+        /* Desktop layout */
+        .container {
+            display: grid;
+            grid-template-columns: 20vw 80vw;
+            grid-template-rows: 10vh 50vh 15vh 80vh 7vh;   
+        }
+
+        div.nav {
+            grid-column: 1 / span 1;
+            grid-row: 2 / span 2;
+            width: 95%;
+            height: 50vh; 
+            display: flex;
+        }
+
+            nav.navMenu {
+                flex-direction: column;
+                align-items:end;
+            }
+
+            .navMenu a {
+                font-size: 40px;
+                align-self: center;
+                padding: 20px;
+            }
+
+            .navMenu:hover a {
+                width: fit-content;
+                height: fit-content;
+            }
+
+
+            svg.svgIcon {
+                align-self: center;
+                width: 50px;
+                height: 50px;
+            }
+
+
+        div.GlonkLogo {
+            display: grid;
+            grid-column: 1 / span 1;
+        }
+
+        div.header {
+            display: grid;
+            grid-column: 2 / span 1;
+            grid-row: 1 / span 2;
+            width: 97.5%;
+        }
+
+            div.divHeaderh1, div.divHeaderh2 {
+                width: fit-content;
+                padding: 5px;
+                height: 40%;
+                font-size: 20px;
+            }
+
+        div.tweet {
+            display: grid;
+            grid-column: 1 / span 1;
+            grid-row: 4 / span 1;
+            height:80%;
+            width: 95%;
+            border-style: solid;
+            border-color: rgba(166, 213, 135, 0.612);
+            border-radius: 20px;
+            box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+        }
+
+            .tweet section {
+                height: fit-content;
+                width: fit-content;
+                padding: 15px;
+            }
+
+            .tweet aside {
+                text-align: center;
+                align-self: center;
+                width: 95%;
+                height: 5%;
+                margin-bottom: 5px;
+                padding: 5px;
+                font-size: 30px;
+            }
+
+            .tweet p {
+                padding: 10px;
+                width: auto;
+                height: 20px;
+                color: rgba(167, 202, 134, 0.718);
+                text-align: left;
+                margin-top: 5px;
+                margin-bottom: 20%;
+                font-size: 18px;
+            }
+
+            .tweet a {
+                color: rgb(211, 239, 209);
+                cursor: pointer;
+                font-size: 20px;
+                margin: 15px;
+                padding: 5px;
+                margin-left: 35%;
+                margin-top: 30%;
+                height: fit-content;
+                width: fit-content;
+                border-radius: 10px;
+                border-color: rgba(166, 213, 135, 0.506);
+                border-style: solid;
+                box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.2); 
+            }
+
+            .tweet a:hover {
+                color: rgb(52, 70, 47);
+            }
+
+        div.emailBorder {
+            display: grid;
+            grid-column: 2 / span 2;
+            grid-row: 3 / span 1;
+            display: inline-block;
+            width: 97.9%;
+        }
+
+            svg.mailIcon {
+                width: 40px;
+                height: 40px;
+                margin-left: 20px;
+                margin-top: 15px;
+                align-self: center;
+                padding: 5px;
+            }
+            
+            p.email {
+                margin-top: 20px;
+                margin-bottom: 0px;
+                padding: 0px;
+                width: 0px;
+                height: 20%;
+            }
+
+            div.emailInput {
+                height: 0px;
+                align-self: center;
+                width: auto;
+                
+            }
+
+            input.emailBox {
+                width: 300px;
+                height: 25px;
+                font-size: 15px;
+            }
+
+            button.subButton {
+                width: 100px;
+                height: 30px;
+                font-size: 18px;
+            }
+
+        div.middle {
+            grid-column: 2 / span 2;
+            grid-row: 4 / span 1;
+            margin-right: 1px;
+            width: 97.5%;
+            scrollbar-width: none;
+        }
+        
+            div.galleryItem {
+                display: inline-block;
+                width: 30%;
+                height: 80%;
+                align-items: center;
+                margin-left: 40px;
+            }
+
+            .galleryItem p {
+                height: 60px;
+                padding-bottom: 10px;
+                text-align: left;
+            }
+
+            .galleryItem h6 {
+                height: 20px;
+                padding: 10px;
+                text-align: left;
+            }
+
+        div.footer {
+            display: grid;
+            grid-column: 2 / span 2;
+            grid-row: 5 / span 1;
+            align-self: center;
+            width: 97.8%;
+        }    
+
+    }
+
+        /* MORE THAN 1600 ONLY */
+        @media only screen and (min-width: 1601px) and (max-width: 1800px) {
+
+            body {
+                background-color: rgba(22, 35, 28, 0.934);
+                overflow-x: hidden;
+            }
+    
+            /* More Than layout */
+            .container {
+                display: grid;
+                grid-template-columns: 20vw 80vw;
+                grid-template-rows: 10vh 50vh 15vh 80vh 7vh;   
+            }
+
+            div.nav {
+                grid-column: 1 / span 1;
+                grid-row: 2 / span 2;
+                width: 95%;
+                height: 50vh; 
+                display: flex;
+            }
+    
+                nav.navMenu {
+                    flex-direction: column;
+                    align-items:end;
+                }
+    
+                .navMenu a {
+                    font-size: 40px;
+                    align-self: center;
+                    padding: 20px;
+                }
+    
+                .navMenu:hover a {
+                    width: fit-content;
+                    height: fit-content;
+                }
+    
+    
+                svg.svgIcon {
+                    align-self: center;
+                    width: 50px;
+                    height: 50px;
+                }
+    
+    
+            div.GlonkLogo {
+                display: grid;
+                grid-column: 1 / 1;
+            }
+    
+            div.header {
+                display: grid;
+                grid-column: 2 / span 1;
+                grid-row: 1 / span 2;
+                width: 97.5%;
+            }
+    
+                div.divHeaderh1, div.divHeaderh2 {
+                    width: fit-content;
+                    padding: 5px;
+                    height: 40%;
+                    font-size: 20px;
+                }
+    
+            div.tweet {
+                display: grid;
+                grid-column: 1 / span 1;
+                grid-row: 4 / span 1;
+                height:80%;
+                width: 95%;
+                border-style: solid;
+                border-color: rgba(166, 213, 135, 0.612);
+                border-radius: 20px;
+                box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+            }
+    
+                .tweet section {
+                    height: fit-content;
+                    width: fit-content;
+                    padding: 15px;
+                }
+    
+                .tweet aside {
+                    text-align: center;
+                    align-self: center;
+                    width: 95%;
+                    height: 5%;
+                    margin-bottom: 5px;
+                    padding: 5px;
+                    font-size: 30px;
+                }
+    
+                .tweet p {
+                    padding: 10px;
+                    width: auto;
+                    height: 20px;
+                    color: rgba(167, 202, 134, 0.718);
+                    text-align: left;
+                    margin-top: 5px;
+                    margin-bottom: 20%;
+                    font-size: 18px;
+                }
+    
+                .tweet a {
+                    color: rgb(211, 239, 209);
+                    cursor: pointer;
+                    font-size: 20px;
+                    margin: 15px;
+                    padding: 5px;
+                    margin-left: 35%;
+                    margin-top: 30%;
+                    height: fit-content;
+                    width: fit-content;
+                    border-radius: 10px;
+                    border-color: rgba(166, 213, 135, 0.506);
+                    border-style: solid;
+                    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.2); 
+                }
+    
+                .tweet a:hover {
+                    color: rgb(52, 70, 47);
+                }
+    
+            div.emailBorder {
+                display: grid;
+                grid-column: 2 / span 2;
+                grid-row: 3 / span 1;
+                display: inline-block;
+                width: 97.9%;
+            }
+    
+                svg.mailIcon {
+                    width: 40px;
+                    height: 40px;
+                    margin-left: 20px;
+                    margin-top: 18px;
+                    padding: 5px;
+                    align-self: center;
+                }
+                
+                p.email {
+                    margin-top: 20px;
+                    margin-bottom: 0px;
+                    padding: 0px;
+                    width: 0px;
+                    height: 20%;
+                }
+    
+                div.emailInput {
+                    height: 0px;
+                    align-self: center;
+                    width: auto;
+                }
+    
+                input.emailBox {
+                    width: 300px;
+                    height: 25px;
+                    font-size: 15px;
+                }
+    
+                button.subButton {
+                    width: 100px;
+                    height: 30px;
+                    font-size: 18px;
+                }
+    
+            div.middle {
+                grid-column: 2 / span 2;
+                grid-row: 4 / span 1;
+                margin-right: 1px;
+                width: 97.5%;
+                scrollbar-width: none;
+            }
+            
+                div.galleryItem {
+                    display: inline-block;
+                    width: 30%;
+                    height: 80%;
+                    align-items: center;
+                    margin-left: 40px;
+                }
+    
+                .galleryItem p {
+                    height: 60px;
+                    padding-bottom: 10px;
+                    text-align: left;
+                }
+    
+                .galleryItem h6 {
+                    height: 20px;
+                    padding: 10px;
+                    text-align: left;
+                }
+    
+            div.footer {
+                display: grid;
+                grid-column: 2 / span 2;
+                grid-row: 5 / span 1;
+                align-self: center;
+                width: 97.8%;
+            }
+        }
+
+    @keyframes logoSpin {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    .GlonkLogo:hover {
+        animation: logoSpin 3s linear infinite;
+        width: 50px;
+        height: 50px;
+        margin-top: 20px;
+        align-self: center;
+        transform-origin: center;
+        display: flex;
+    }
+
+
+
+
+
+
+
+
+
+
+    .montserrat p, h2, h3, h6, aside, section, p.email {
+    font-family: "Montserrat", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+  }
+
+
+    html, body {
+        padding: 0px;
+        margin: 0px;
+      }
+    
+    body {
+        overflow-x: hidden;
+      }
+    
+    header {
+        padding: 10px;
+    }
+
+    nav ul,nav li {
+        text-decoration: none;
+        color: white;
+        white-space: nowrap;
+        justify-content: start;
+        float: left;
+        list-style: none;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: white;
+    }
+    
+    .nav {
+        background-color: rgba(216, 216, 255, 0.073);
+        grid-column: 1 / span 1;
+        grid-row: 1 / span 1;
+        float: left;
+        margin: 5px;
+        border-radius: 20px;
+        box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+        display: flex;
+        list-style-type: none;
+        justify-content: center;
+        align-self: center;
+    }
+
+    div.header {
+        color: rgb(210, 249, 206);
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.613);
+        flex-direction: column;
+        justify-content: flex-end;
+        display: flex;
+        padding: 5px;
+        padding-bottom: 0px;   
+    }
+
+        .divHeaderh1 {
+                background-color: rgba(250, 235, 215, 0.383);
+                border-radius: 8px;
+                box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.2); 
+                padding: 2px;
+                width: 101.5%;
+                height: auto;
+                margin: 0px;
+            }
+
+            .divHeaderh1 h2 {
+                padding: 1px;
+            }
+            
+        .divHeaderh2 {
+                background-color: rgba(24, 23, 21, 0.671);
+                border-radius: 8px;
+                box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.2); 
+                padding: 2px;
+                width: 101.5%;
+                height: auto;
+                margin: 0px;
+        }
+
+            .divHeaderh2 h3 {
+                padding: 1px;
+            }
+
+            div.buttons-container {
+                border-radius: 10px;
+                opacity: 90%;
+                box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+            }
+
+            button.button {
+                color: rgba(201, 255, 165, 0.506);
+                background-color: rgba(166, 213, 135, 0.506);
+                width: 24.7%;
+                height: auto;
+                padding: 5px;
+                align-items: center;
+                border-radius: 10px;
+                border-style: hidden;
+                font-size: large;
+            }
+
+                button.button:hover {
+                    background-color: rgba(142, 231, 177, 0.082);
+                    color: rgb(231, 255, 212);
+                }
+        
+    .GlonkLogo {
+        transform: scale(5);
+        background-color: rgba(142, 231, 177, 0.082);
+        border-radius: 100px;
+        grid-row: 2 / span 1;
+        background-size: cover;
+        width: auto;
+        height: 17px;
+        margin: 0px auto;
+        box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+        display: flex;
+    }
+
+        .logoHolder {
+            align-self:center ;
+            width: 100%;
+            background-size: cover;
+        }
+    
+    .header {
+            grid-column: 1 / span 1;
+            grid-row: 3 / span 1;
+            display: flex;
+            width: 99.5%;
+            height: auto;
+            background-image: url(./icons/forest.png);
+            background-size: cover;
+            background-position: center;
+            border-style: solid;
+            border-color: rgba(166, 213, 135, 0.612);
+            border-radius: 20px;
+            border-top-width: 15px;
+            box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+    }
+
+
+    .emailBorder {
+        border-radius: 10px;
+        border-color: rgba(166, 213, 135, 0.506);
+        border-style: solid;
+        grid-row: 4/ span 1;
+        opacity: 70%;
+        width: 95%;
+        height: auto;
+        margin-left: 4px;
+        margin-top: 1px;
+    }
+    
+        .mailIcon {
+            padding-left: 10px;
+            padding-top: 10px;
+            margin-right: 5px;
+            opacity: 85%;
+            float: left;
+            height: 60px;
+            width: 60px;
+        }
+
+        p.email {
+            color: rgba(166, 213, 135, 0.506);
+            font-style:oblique;
+            padding: 2px;
+            font-size: large;
+            width: auto;
+            text-align: left;
+            height: 42%;
+        }
+        
+        
+        .emailBox {
+            font-size: 10px;
+            height: 10px;  
+            height: 13px;
+            margin-left: 2px;
+        }
+
+        .subButton {
+            font-size: 10px;
+            margin-left: 3px;
+            height: 20px;
+            width: 80px;    
+        }
+
+        .emailInput {
+            width: 100%;
+            height: 30%;
+            display: flex;
+            justify-content: center;
+        }
+
+    .middle {
+            grid-row: 5 / span 1;
+            box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+            border-style: solid;
+            background-color: rgba(119, 177, 110, 0.211);
+            border-color: rgba(166, 213, 135, 0.506);
+            border-radius: 30px;
+            border-top-width: 15px;
+            position: relative;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 5px;
+            margin-top: 1px;
+            width: 95%;
+            height: auto; 
+            scrollbar-width: none;
+    }
+        
+
+            .galleryItem {
+                float: left;
+                text-align: center;
+                align-items: center;
+                width: 100%;
+                
+            }
+
+            .galleryItem img {
+                border-radius: 10px;
+                border-color: rgba(166, 213, 135, 0.506);
+                border-style: solid;
+                opacity: 80%;
+                margin-top: 10px;
+                width: 250px;
+                height: 200px;
+                box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+                justify-content: center;
+            }
+
+            .galleryItem figure {
+                color: rgba(166, 213, 135, 0.506);
+                margin: 0px;
+                font-size: larger;
+            }
+
+            .galleryItem h6 {
+                color: rgb(155, 162, 167);
+                margin-top: 80px;
+            }
+
+            .pointerLink:hover {
+                cursor: pointer;
+            }
+
+            .galleryItem p {
+                color:rgb(153, 177, 153);
+                align-self: center;   
+            }
+
+    .footer {
+            grid-row: 6 / span 1;
+            box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+            border-style: solid;
+            background-color: rgba(119, 177, 110, 0.211);
+            border-color: rgba(166, 213, 135, 0.506);
+            border-radius: 10px;
+            width: 95.5%;
+            height: auto;
+            margin-left: 4px;
+            margin-top: 1px;
+            margin-bottom: 2px;
+            float: left;
+    }
+
+        .footer p {
+            color:rgb(153, 177, 153);
+            padding: 10px;
+            margin: 0px;
+            float: left;
+        }
+
+        .footer img {
+            width: 30px;
+            height: 30px;
+            float: right;
+            margin-top: 10px;
+            opacity: 80%;
+            align-self: center;
+        }
+
+
+
+        
+        .navHome:hover, .navFav:hover, .navInfo:hover, .navSearch:hover {
+            background-color: rgba(164, 217, 161, 0.453);
+            border-radius: 10px;
+            width: fit-content;
+            height: fit-content;
+        }
+
+
+
+
+        .navMenu {
+            opacity: 90%;
+
+        }
+
+
+        .navHome {
+            display: flex;
+            padding-right: 25px;
+            padding-left: 25px;
+            height: auto;
+            width: auto;
+            border-radius: 20px;
+            font-size: 20px;
+        }
+
+        .navFav {
+            display: flex;
+            padding-left: 25px;
+            padding-right: 25px;
+            height: auto;
+            border-radius: 20px;
+            font-size: 20px;
+        }
+
+        .navInfo {
+            display: flex;
+            padding-left: 25px;
+            padding-right: 25px;
+            height: auto;
+            border-radius: 20px;
+            font-size: 20px;
+        }
+
+        .navSearch {
+            display: flex;
+            padding-left: 25px;
+            padding-right: 25px;
+            height: auto;
+            border-radius: 20px;
+            font-size: 20px;
+        }
